@@ -19,6 +19,7 @@ DEPEND="
   dev-libs/glib:2
   dev-libs/json-glib
   dev-libs/libevdev
+  dev-libs/wayland
   gui-libs/gtk:4
   gui-libs/gtk4-layer-shell
   sys-libs/glibc
